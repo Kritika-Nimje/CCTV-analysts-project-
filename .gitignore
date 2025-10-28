@@ -1,0 +1,6 @@
+# Ignore secrets and temp files
+gcs-service-account.json
+temp_clips/
+__pycache__/
+*.env
+
